@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krithika V | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Portfolio of Krithika V</div>
+            <div class="menu-btn">☰</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Krithika V</span></h1>
+            <p class="tagline">Computer & Communication Engineering @ Amrita Vishwa Vidyapeetham</p>
+            <p class="description">ML/AI Enthusiast | Full Stack Learner</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="#projects" class="btn btn-secondary">View Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I’m an aspiring software developer with a passion for AI and ML in particular. Currently pursuing my degree in Computer and Communication Engineering, I'm constantly working towards upskilling myself and expanding my domain of knowledge. As of now, I'm working towards building a strong portfolio in full stack development. </p>
+                    <p>From building IoT-based projects to developing ML models for tech fairs and hackathons, I like working on solutions that have an impact. I also work on passion projects on the side that blend creativity and functionality.</p>
+                    <p>Currently working on a deepfake detection system using computer vision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-microchip"></i></div>
+                    <h3>Sketch2Circuit</h3>
+                    <p>Deep learning pipeline converting hand-drawn circuit diagrams to digital schematics and SPICE netlists using ThinWireUNet architecture.</p>
+                    <div class="project-tech">
+                        <span>PyTorch</span>
+                        <span>OpenCV</span>
+                        <span>Albumentations</span>
+                        <span>NetworkX</span>
+			<span>scikit-learn</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Cardiac Arrhythmia Classifier</h3>
+                    <p>ML models (PCA, Random Forest, TensorFlow) on ECG data for accurate cardiac arrhythmia classification and early diagnosis.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>scikit-learn</span>
+                        <span>TensorFlow</span>
+                        <span>Keras</span>
+			<span>NumPy</span>
+			<span>Matplotlib</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/krithika-va/ca-classifier" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-car"></i></div>
+                    <h3>Driver Drowsiness Detection</h3>
+                    <p>ANFIS-based system using facial features (EAR, MAR, PERCLOS, head pitch) to classify alert vs drowsy states with performance comparison.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>OpenCV</span>
+                        <span>MediaPipe</span>
+                        <span>MATLAB</span>
+			<span>Seaborn</span>
+			<span>Matplotlib</span>
+			<span>Pandas</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/krithika-va/drowsiness-detection-system" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-video"></i></div>
+                    <h3>Deepfake Detection</h3>
+                    <p>Deep learning model using FaceForensics++ dataset to classify real vs fake videos for media authenticity verification.</p>
+                    <div class="project-tech">
+                        <span>PyTorch</span>
+                        <span>OpenCV</span>
+                        <span>Albumentations</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Expiry Date Management System</h3>
+                    <p>IoT-based expiry tracking with Arduino, ESP32, and sensors to monitor produce conditions and reduce food spoilage.</p>
+                    <div class="project-tech">
+                        <span>Arduino IDE</span>
+                        <span>Blynk</span>
+                        <span>HTML/CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                    <div class="achievement-badge">🏆 Sparktank '25 Top Qualifier</div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-chalkboard-user"></i></div>
+                    <h3>Placement & Training System</h3>
+                    <p>Role-based PHP-MySQL platform streamlining student registrations, applications, and scheduling for placement efficiency.</p>
+                    <div class="project-tech">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>HTML/CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/krithika-va/training-placement-management-system" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-hotel"></i></div>
+                    <h3>Hotel Management System</h3>
+                    <p>Python-Tkinter application for reservations, guest management, and events reducing booking conflicts.</p>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Tkinter</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/krithika-va/hotel-management-system" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-water"></i></div>
+                    <h3>Automatic Hydroponic System</h3>
+                    <p>ESP32-based monitoring of TDS, temperature, humidity and turbidity with automated nutrient dosing via peristaltic pumps.</p>
+                    <div class="project-tech">
+                        <span>Arduino IDE</span>
+                        <span>Blynk</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="skills-category">
+                <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                <div class="skills-list">
+                    <span>HTML</span><span>CSS</span><span>C</span><span>C++</span><span>Python</span><span>MySQL</span><span>Java</span>
+
+                </div>
+            </div>
+            <div class="skills-category">
+                <h3><i class="fas fa-brain"></i> ML/DL Frameworks</h3>
+                <div class="skills-list">
+                    <span>TensorFlow</span><span>Keras</span><span>PyTorch</span><span>scikit-learn</span><span>OpenCV</span>
+                    <span>MediaPipe</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span>
+                </div>
+            </div>
+            <div class="skills-category">
+                <h3><i class="fas fa-microchip"></i> IoT & Hardware</h3>
+                <div class="skills-list">
+                    <span>Raspberry Pi</span><span>ESP32</span><span>Arduino Uno</span><span>Blynk</span><span>ThingSpeak</span>
+                </div>
+            </div>
+            <div class="skills-category">
+                <h3><i class="fas fa-cloud"></i> Tools & Cloud</h3>
+                <div class="skills-list">
+                    <span>Git</span><span>VS Code</span><span>AWS (EC2, S3)</span><span>Flask</span><span>MATLAB</span>
+                    <span>GNU Radio</span>
+                </div>
+            </div>
+            <div class="skills-category">
+  		  <h3><i class="fas fa-certificate"></i> Certification</h3>
+  		  <div class="skills-list">
+     		   <a href="https://www.credly.com/badges/8328a63d-ee62-4f75-8f06-d18c26de8182/linked_in_profile" target="_blank" class="cert-link">
+           		 <span class="cert-badge">🎓 AWS Academy Cloud Foundations →</span>
+       		   </a>
+  	    </div>
+</div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-container">
+             <form action="https://formspree.io/f/xlgvavbk" method="POST">
+              <input type="text" name="name" placeholder="Your Name" required>
+              <input type="email" name="email" placeholder="Your Email" required>
+              <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <p id="formMessage" class="form-message"></p>
+             </form>
+                <div class="contact-info">
+                    <h3>Connect with me</h3>
+                    <p><i class="fas fa-envelope"></i> krithivrajan@gmail.com</p>
+		    <p><i class="fas fa-graduation-cap"></i> B.Tech CCE, 2027</p>
+		    <p><i class="fas fa-map-marker-alt"></i> Coimbatore, India</p>
+                    <div class="social-links">
+                        <a href="https://github.com/krithika-va"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://www.linkedin.com/in/krithika-v04042005/"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                        <a href="https://www.hackerrank.com/profile/krithivrajan"><i class="fab fa-hackerrank"></i> HackerRank</a>
+			<a href="https://leetcode.com/u/krithika_va/"><i class="fas fa-code"></i> LeetCode</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Krithika V. All rights reserved. | B.Tech CCE @ Amrita Vishwa Vidyapeetham</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
